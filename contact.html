@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f5f0fa;
+            color: #333;
+        }
+
+        nav {
+            background-color: #7044a5;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav h2 {
+            color: white;
+            margin-bottom: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffd6f5;
+        }
+
+        .container {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #7044a5;
+            margin-bottom: 10px;
+        }
+
+        .container p {
+            margin-bottom: 25px;
+        }
+
+        .contact-form {
+            background: white;
+            max-width: 600px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px #00000015;
+            text-align: left;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #7044a5;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 15px;
+        }
+
+        textarea {
+            height: 120px;
+            resize: vertical;
+        }
+
+        button {
+            background-color: #7044a5;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 15px;
+            margin-right: 10px;
+        }
+
+        button:hover {
+            background-color: #59327f;
+        }
+
+        .reset {
+            background-color: #999;
+        }
+
+        footer {
+            background: #7044a5;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <h2>MY PERSONAL WEBSITE</h2>
+        <a href="index.html">Home</a>
+        <a href="details.html">Details</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="container">
+
+        <h1>Contact Me</h1>
+        <p>Feel free to fill in the form below to contact me.</p>
+
+        <form class="contact-form" action="#" method="post">
+
+            <label>Full Name:</label>
+            <input type="text" name="fullname"
+                   placeholder="Enter your full name" required>
+
+            <label>Email Address:</label>
+            <input type="email" name="email"
+                   placeholder="Enter your email" required>
+
+            <label>Phone Number:</label>
+            <input type="tel" name="phone"
+                   placeholder="Enter your phone number">
+
+            <label>Subject:</label>
+            <input type="text" name="subject"
+                   placeholder="Enter subject" required>
+
+            <label>Message:</label>
+            <textarea name="message"
+                      placeholder="Write your message here..."
+                      required></textarea>
+
+            <button type="submit">Submit</button>
+
+            <button type="reset" class="reset">Reset</button>
+
+        </form>
+
+    </div>
+
+    <footer>
+        <p>© 2026 My Personal Website | Created by Nor Erisya</p>
+    </footer>
+
+</body>
+</html>

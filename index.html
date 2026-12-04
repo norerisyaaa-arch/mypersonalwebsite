@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f5f0fa;
+            color: #333;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #7044a5;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav h2 {
+            color: white;
+            margin-bottom: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffd6f5;
+        }
+
+        /* Home */
+        .home {
+            text-align: center;
+            padding: 70px 20px;
+            background: linear-gradient(135deg, #d9c3f0, #f5d6ed);
+        }
+
+        .home img {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid white;
+            margin-bottom: 20px;
+        }
+
+        .home h1 {
+            font-size: 35px;
+            color: #59327f;
+            margin-bottom: 10px;
+        }
+
+        .home p {
+            font-size: 18px;
+        }
+
+        /* Sections */
+        section {
+            padding: 50px 10%;
+            text-align: center;
+        }
+
+        section h2 {
+            color: #7044a5;
+            margin-bottom: 25px;
+            font-size: 28px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            margin: 15px auto;
+            max-width: 700px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px #00000015;
+            line-height: 1.8;
+        }
+
+        .skills {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .skills span {
+            background: #7044a5;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 25px;
+        }
+
+        footer {
+            background: #7044a5;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <h2>MY PERSONAL WEBSITE</h2>
+        <a href="index.html">Home</a>
+        <a href="details.html">Details</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- Home Section -->
+    <div class="home" id="home">
+        <img src=c:\Users\erisya\Downloads\gmbrerisya.jpg>
+        <h1>Hello! I'm Nor Erisya Binti Norazam Shah </h1>
+        <p>Welcome to My Personal Website</p>
+        <p>A student who loves learning new things.</p>
+    </div>
+
+    <!-- About Me -->
+    <section id="about">
+        <h2>About Me</h2>
+        <div class="card">
+            <p>
+                Hi! My name is Nor Erisya Binti Norazam Shah .
+                I am from Selangor .
+                I am a student at Polythecnic Tuanku Syed Sirajuddin .
+                I am a friendly, hardworking and responsible person.
+                I enjoy learning new skills and exploring new experiences.
+            </p>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+        <h2>My Education</h2>
+        <div class="card">
+            <h3>My Education Background</h3>
+            <p>Primary School: Sk Bandar Baru Selayang 2 </p>
+            <p>Secondary School: Smk Darul Ehsan </p>
+            <p>College: Polythecnic Tuanku Syed Sirajuddin</p>
+            <p>Course: Diploma  Information Technology</p>
+        </div>
+    </section>
+
+    <!-- Hobbies -->
+    <section id="hobby">
+        <h2>My Hobbies & Interests</h2>
+        <div class="skills">
+            <span>🎵 Listening to Music</span>
+            <span>📸 Photography</span>
+            <span>✈️ Travelling</span>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <div class="card">
+            <p>📧 Email: norerisyaaa@gmail.com</p>
+            <p>📱 Phone: 0136226331</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>©️ 2026 My Personal Website | Created by Nor Erisya </p>
+    </footer>
+
+</body>
+</html>
